@@ -1,12 +1,11 @@
 # ATOTO MiTo Launcher
 
-A lightweight Android launcher for the ATOTO A6 head unit (Android 6 / API 23).
-
-## Design goals
-- Black and Alfa Romeo red interface inspired by a Batcomputer.
-- MiTo vehicle artwork as the central visual element.
-- Shortcuts for Maps, Spotify, Radio, Phone, Bluetooth, Apps, Wi-Fi, EQ, File Manager, Home and Screen.
-- Optimized for a 2 GB RAM head unit.
+Launcher Android leggero per ATOTO A6 (Android 6.0 / API 23), con interfaccia e aree di tocco definite in `home.png` e `MainActivity.java`.
 
 ## Build
-The project will include an Android Gradle build and a GitHub Actions workflow to produce an APK.
+
+La GitHub Action `APK` compila la variante debug con Java 17 e Gradle 8.7. L'APK viene pubblicato come artifact `MiTo-Launcher-apk`.
+
+## Requisiti
+- minSdk 23
+- Nessuna libreria aggiuntiva
