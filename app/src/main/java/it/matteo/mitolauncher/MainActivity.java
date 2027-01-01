@@ -28,8 +28,8 @@ public class MainActivity extends Activity {
       p.setColor(Color.rgb(18,24,32));c.drawCircle(768,150,62,p);p.setStyle(Paint.Style.STROKE);p.setStrokeWidth(5);p.setColor(grey);c.drawCircle(768,150,62,p);p.setStyle(Paint.Style.FILL);txt("ALFA ROMEO",711,132,17,white,true);txt("◉",742,177,44,red,true);txt("MiTo",690,275,88,red,true);
       line(480,132,660,132,4,red);line(875,132,1055,132,4,red);
       // side tiles
-      tile(18,194,394,292,"Maps","Navigazione","●",0);tile(18,324,394,458,"Spotify","Musica","♫",1);tile(18,486,394,620,"Radio","FM / AM","◉",2);
-      tile(1142,194,1518,292,"Telefono","Chiamate","☎",3);tile(1142,324,1518,458,"Bluetooth","Dispositivi","ᛒ",4);tile(1142,486,1518,620,"App","Applicazioni","▦",5);
+      tile(18,194,394,292,"Maps","Navigazione","●",0);tile(18,324,394,458,"Spotify","Musica","♫",1);tile(18,486,394,620,"Telefono","Chiamate","☎",3);
+      tile(1142,194,1518,292,"Radio","FM / AM","◉",2);tile(1142,324,1518,458,"Bluetooth","Dispositivi","ᛒ",4);tile(1142,486,1518,620,"App","Applicazioni","▦",5);
       drawCar();
       // floor reflection and page dots
       p.setShader(new LinearGradient(0,630,0,730,0x55ff1835,Color.TRANSPARENT,Shader.TileMode.CLAMP));c.drawRect(380,630,1150,730,p);p.setShader(null);
@@ -49,8 +49,8 @@ public class MainActivity extends Activity {
       p.setColor(white);c.drawOval(1000,520,1065,550,p);txt("MiTo",700,565,24,white,true);
     }
     public boolean onTouchEvent(android.view.MotionEvent e){if(e.getAction()!=MotionEvent.ACTION_UP)return true;float x=e.getX()/sx,y=e.getY()/sy;String a=null;
-      if(x<420&&y>180&&y<630){a=y<310?"MAPS":y<470?"SPOTIFY":"RADIO";}
-      else if(x>1110&&y>180&&y<630){a=y<310?"PHONE":y<470?"BLUETOOTH":"APPS";}
+      if(x<420&&y>180&&y<630){a=y<310?"MAPS":y<470?"SPOTIFY":"PHONE";}
+      else if(x>1110&&y>180&&y<630){a=y<310?"RADIO":y<470?"BLUETOOTH":"APPS";}
       else if(y>735){int i=Math.min(4,Math.max(0,(int)(x/307)));a=new String[]{"EQ","FILE","HOME","WIFI","SCREEN"}[i];}
       if(a!=null)launch(a);return true;}
   }
