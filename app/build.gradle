@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'it.matteo.mitolauncher'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'it.matteo.mitolauncher'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
